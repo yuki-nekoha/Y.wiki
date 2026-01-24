@@ -1,6 +1,10 @@
 <br>
-[[Home]]
+**[[Home]]**
 <br>
+<br>
+
+***
+
 <details close>
 <summary>インポスター陣営</summary>
 <h4>TOH-Fの役職</h4>
@@ -17,3 +21,4 @@
 ・ [[ペットマスター]]<br>
 ・ [[リモートボンバー]]<br>
 ・ [[冷酷な狼]]<br>
+</details>
