@@ -1,3 +1,4 @@
+<details close>
 <summary>インポスター陣営</summary>
 <h4>TOH-Fの役職</h4>
 ・ [[林檎売りの老婆]]<br>
