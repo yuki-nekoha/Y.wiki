@@ -1,3 +1,5 @@
+<br>
+<br>
 <details close>
 <summary>インポスター陣営</summary>
 <h4>TOH-Fの役職</h4>
