@@ -1,4 +1,5 @@
 <br>
+[[Home]]
 <br>
 <details close>
 <summary>インポスター陣営</summary>
